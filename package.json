@@ -1,0 +1,17 @@
+{
+  "name": "1claw-kill-switch",
+  "version": "1.0.0",
+  "description": "Demo of 1Claw short-lived agent JWTs, caching, and immediate vs expiry-bound revocation",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "agent": "node agent.mjs",
+    "agent:short": "node agent.mjs --short",
+    "server": "node server.mjs"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
